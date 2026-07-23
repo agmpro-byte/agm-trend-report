@@ -39,10 +39,29 @@
     text-transform:uppercase; margin:0 0 12px;
   }
   .lede{font-size:18px; color:var(--body)}
-  .hero{
-    display:block; width:100%; height:auto; border-radius:10px;
-    margin:26px 0 4px; border:1px solid var(--line);
+  .preview{
+    margin:26px 0 6px; border:1px solid var(--line); border-radius:10px;
+    overflow:hidden; background:#0d100f;
   }
+  .pv-bar{
+    background:#181d1b; padding:9px 12px; display:flex; gap:6px;
+    border-bottom:1px solid var(--line);
+  }
+  .pv-bar span{width:9px; height:9px; border-radius:50%; background:#2f3734; display:block}
+  .pv-body{padding:22px 24px 26px}
+  .pv-mast{
+    color:var(--green); font-size:11px; font-weight:700; letter-spacing:2px;
+  }
+  .pv-date{color:var(--mute); font-size:11px; margin:3px 0 18px}
+  .pv-sec{
+    border-left:2px solid var(--green); padding:2px 0 2px 13px; margin:0 0 17px;
+  }
+  .pv-h{
+    color:var(--ink); font-family:Georgia,'Times New Roman',serif;
+    font-size:14px; margin-bottom:8px;
+  }
+  .pv-l{height:7px; border-radius:3px; background:#232a27; margin:6px 0}
+  .pv-link{background:linear-gradient(90deg,var(--green-dim),#1e6b1e)}
   .caption{color:var(--mute); font-size:13px; margin:0 0 8px; text-align:center}
   .sample{
     display:block; width:100%; height:auto; border-radius:8px;
@@ -90,10 +109,30 @@
     changed in the industry, and what it means for the way you quote, schedule, and follow up.
   </p>
 
-  <img class="hero"
-       src="https://assets.cdn.filesafe.space/rSoIYk3EJvJh7Tf0CQ4u/media/699e52db8ae9a144d348963e.png"
-       alt="A contractor reviewing live job activity — new leads, approved quotes and reviews — on a tablet"
-       loading="lazy" width="1322" height="738">
+  <div class="preview" role="img" aria-label="Preview of a weekly issue: masthead, a highlights section, a what-this-means section, and inline source links.">
+    <div class="pv-bar"><span></span><span></span><span></span></div>
+    <div class="pv-body">
+      <div class="pv-mast">THE WEEKLY INDUSTRY REPORT</div>
+      <div class="pv-date">Thursday · Issue 30</div>
+      <div class="pv-sec">
+        <div class="pv-h">Highlights of the week</div>
+        <div class="pv-l" style="width:96%"></div>
+        <div class="pv-l" style="width:88%"></div>
+        <div class="pv-l pv-link" style="width:42%"></div>
+      </div>
+      <div class="pv-sec">
+        <div class="pv-h">What this means for your business</div>
+        <div class="pv-l" style="width:93%"></div>
+        <div class="pv-l" style="width:71%"></div>
+      </div>
+      <div class="pv-sec">
+        <div class="pv-h">AGM Pro Tip</div>
+        <div class="pv-l" style="width:84%"></div>
+        <div class="pv-l pv-link" style="width:36%"></div>
+      </div>
+    </div>
+  </div>
+  <p class="caption">What lands in your inbox — sections, not a wall of links.</p>
 
   <div class="card">
     <h2>What's in it</h2>
